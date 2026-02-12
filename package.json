@@ -1,0 +1,25 @@
+{
+  "name": "shipping-news-aggregator",
+  "version": "1.0.0",
+  "description": "Google News RSS feed aggregator for shipping industry keywords",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:37604/git/avpk729/shipping-news-aggregator"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "express": "^5.2.1",
+    "moment": "^2.30.1",
+    "node-cron": "^4.2.1",
+    "rss-parser": "^3.13.0"
+  }
+}
